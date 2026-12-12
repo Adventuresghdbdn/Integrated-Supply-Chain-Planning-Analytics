@@ -1,12 +1,26 @@
-# 📦 Integrated Supply Chain Planning & Analytics
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>   \<img src="[https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" alt="SQL Server"/>   \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" alt="Excel"/>   \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" alt="Power BI"/> \</p>
+<h1 align="center">📦 Integrated Supply Chain Planning & Analytics</h1>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Supply_Chain-Demand_Planning-2563EB?style=flat-square](https://img.shields.io/badge/Supply_Chain-Demand_Planning-2563EB?style=flat-square)" alt="Demand planning"/>   \<img src="[https://img.shields.io/badge/Inventory-Optimization-059669?style=flat-square](https://img.shields.io/badge/Inventory-Optimization-059669?style=flat-square)" alt="Inventory optimization"/>   \<img src="[https://img.shields.io/badge/S%26OP-Production_Planning-7C3AED?style=flat-square](https://img.shields.io/badge/S%26OP-Production_Planning-7C3AED?style=flat-square)" alt="S&OP"/>   \<img src="[https://img.shields.io/badge/Data-Synthetic_Training_Case-blue?style=flat-square](https://img.shields.io/badge/Data-Synthetic_Training_Case-blue?style=flat-square)" alt="Synthetic case"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+</p>
 
-\<p align="center">   \<strong>From demand forecasting to inventory optimization — building a data-driven supply chain plan.\</strong> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Supply_Chain-Demand_Planning-2563EB?style=flat-square" alt="Demand Planning"/>
+  <img src="https://img.shields.io/badge/Inventory-Optimization-059669?style=flat-square" alt="Inventory Optimization"/>
+  <img src="https://img.shields.io/badge/S%26OP-Production_Planning-7C3AED?style=flat-square" alt="S&OP"/>
+</p>
 
-\<p align="center">   An end-to-end supply chain analytics case study focused on demand planning, inventory management, material requirements, production capacity, and supplier performance for a fictional electrical-equipment manufacturing plant in Vadodara, India. \</p>
+<h3 align="center">From Demand Forecasting to Inventory Optimization</h3>
+
+<p align="center">
+  An end-to-end supply chain analytics case study covering demand planning,
+  inventory optimization, MRP, production capacity, and supplier performance.
+</p>
+
 
 ---
 
