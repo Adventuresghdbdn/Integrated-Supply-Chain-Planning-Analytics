@@ -54,12 +54,16 @@ In this case study, I analysed a fictional electrical-equipment manufacturing pl
 
 ## 🏗️ Supply Chain Planning Framework
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Stage_1-Demand_Analysis-2563EB?style=for-the-badge](https://img.shields.io/badge/Stage_1-Demand_Analysis-2563EB?style=for-the-badge)" alt="Demand analysis"/>
-&#x20; \<img src="[https://img.shields.io/badge/Stage_2-Forecasting-7C3AED?style=for-the-badge](https://img.shields.io/badge/Stage_2-Forecasting-7C3AED?style=for-the-badge)" alt="Forecasting"/>
-&#x20; \<img src="[https://img.shields.io/badge/Stage_3-Inventory_Planning-0891B2?style=for-the-badge](https://img.shields.io/badge/Stage_3-Inventory_Planning-0891B2?style=for-the-badge)" alt="Inventory planning"/>
-&#x20; \<img src="[https://img.shields.io/badge/Stage_4-MRP-059669?style=for-the-badge](https://img.shields.io/badge/Stage_4-MRP-059669?style=for-the-badge)" alt="MRP"/>
-\</p>
+
+<h2>🏗️ Supply Chain Planning Framework</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Stage_1-Demand_Analysis-2563EB?style=for-the-badge" alt="Demand Analysis"/>
+  <img src="https://img.shields.io/badge/Stage_2-Forecasting-7C3AED?style=for-the-badge" alt="Forecasting"/>
+  <img src="https://img.shields.io/badge/Stage_3-Inventory_Planning-0891B2?style=for-the-badge" alt="Inventory Planning"/>
+  <img src="https://img.shields.io/badge/Stage_4-MRP-059669?style=for-the-badge" alt="MRP"/>
+</p>
+
 
 ```mermaid
 flowchart TD
@@ -103,9 +107,13 @@ flowchart TD
 
 ## 🛠️ Technology Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,mysql,git,github&theme=light](https://skillicons.dev/icons?i=python,mysql,git,github\&theme=light)" alt="Development technologies"/>
-\</p>
+
+<h2>🛠️ Technology Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github&theme=light" alt="Python, MySQL, Git and GitHub"/>
+</p>
+
 
 | Technology       | Purpose                                                                     |
 | ---------------- | --------------------------------------------------------------------------- |
