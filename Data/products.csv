@@ -1,0 +1,9 @@
+product_id,product_name,family,unit_cost,unit_price,hours_per_unit,prod_lead_time_days
+P01,MCB 1P 10A,MCB,95,150,0.04,5
+P02,MCB 3P 32A,MCB,380,560,0.08,5
+P03,RCCB 2P 40A,RCCB,520,780,0.1,7
+P04,MCCB 100A,MCCB,2100,3100,0.35,10
+P05,MCCB 250A,MCCB,5200,7400,0.6,14
+P06,Contactor 25A,Contactor,450,650,0.12,7
+P07,Distribution Board 8W,Dist. Board,1400,2000,0.3,10
+P08,Isolator 63A,Isolator,700,1000,0.15,7

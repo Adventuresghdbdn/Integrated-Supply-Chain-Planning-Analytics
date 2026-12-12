@@ -1,0 +1,11 @@
+component_id,component_name,supplier_id,unit_cost,planned_lead_time_days
+C01,Plastic housing,S1,12.0,10
+C02,Copper contact set,S2,18.0,14
+C03,Bimetal strip,S4,6.5,21
+C04,Coil / electromagnet,S4,55.0,21
+C05,Spring set,S4,3.0,14
+C06,Arc chute plates,S3,9.0,12
+C07,Steel enclosure,S3,210.0,15
+C08,Copper busbar,S2,85.0,14
+C09,Terminal screw set,S5,2.5,7
+C10,Packaging carton,S5,4.0,7
